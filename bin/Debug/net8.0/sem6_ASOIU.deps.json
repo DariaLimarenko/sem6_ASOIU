@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "sem6_ASOIU/1.0.0": {
+        "runtime": {
+          "sem6_ASOIU.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sem6_ASOIU/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+/home/onor/sem6_ASOIU/bin/Debug/net8.0/sem6_ASOIU
+/home/onor/sem6_ASOIU/bin/Debug/net8.0/sem6_ASOIU.deps.json
+/home/onor/sem6_ASOIU/bin/Debug/net8.0/sem6_ASOIU.runtimeconfig.json
+/home/onor/sem6_ASOIU/bin/Debug/net8.0/sem6_ASOIU.dll
+/home/onor/sem6_ASOIU/bin/Debug/net8.0/sem6_ASOIU.pdb
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.GeneratedMSBuildEditorConfig.editorconfig
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.AssemblyInfoInputs.cache
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.AssemblyInfo.cs
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.csproj.CoreCompileInputs.cache
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.dll
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/refint/sem6_ASOIU.dll
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.pdb
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/sem6_ASOIU.genruntimeconfig.cache
+/home/onor/sem6_ASOIU/obj/Debug/net8.0/ref/sem6_ASOIU.dll
